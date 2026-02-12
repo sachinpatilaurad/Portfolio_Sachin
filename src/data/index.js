@@ -1,34 +1,37 @@
 import { Github, ExternalLink, Code2, Server, Terminal, Database, Layout, Smartphone, Globe, Cpu } from 'lucide-react';
+import BhagvadGita from '../assets/BhagvadGita.png';
+import FixOurCity from '../assets/FixOurCity.png';
 
 export const projects = [
   {
-    title: "E-Commerce Dashboard",
-    description: "A comprehensive dashboard for managing products, orders, and customers with real-time analytics.",
-    tech: ["React", "Tailwind", "Recharts", "Node.js","JavaScript",],
-    github: "#",
-    live: "#",
-    thumbnail: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=2426&auto=format&fit=crop",
+    title: "Fix Our City",
+    description: "A community-focused platform for reporting and resolving civic issues, enhancing urban maintenance through citizen engagement.",
+    tech: ["React", "Node.js", "Express", "MongoDB", "Tailwind CSS"],
+    github: "https://github.com/sachinpatilaurad/FixOurCity",
+    live: "https://fix-our-city.vercel.app/",
+    thumbnail: FixOurCity,
     features: [
-      "Real-time sales analytics",
-      "Dark/Light mode toggle",
-      "Role-based access control",
-      "Inventory management system"
+      "Real-time issue reporting",
+      "Geolocation tagging",
+      "Status tracking dashboard",
+      "Image upload support"
     ]
   },
   {
-    title: "AI Chat Application",
-    description: "Modern chat interface powered by OpenAI's GPT-4, featuring streaming responses and code highlighting.",
-    tech: ["Next.js", "TypeScript", "OpenAI API", "Prisma"],
-    github: "#",
-    live: "#",
-    thumbnail: "https://images.unsplash.com/photo-1531746790731-6c087fecd65a?q=80&w=2000&auto=format&fit=crop",
+    title: "Bhagavad Gita AI",
+    description: "An AI-powered spiritual guide that provides contextual wisdom from the Bhagavad Gita using advanced natural language processing.",
+    tech: ["React", "Tailwind CSS", "Google Cloud", "Node.js"],
+    github: "https://github.com/sachinpatilaurad/bhagavad-gita",
+    live: "https://bhagavad-gita-plum.vercel.app/",
+    thumbnail: BhagvadGita,
     features: [
-      "Real-time streaming responses",
-      "Code syntax highlighting",
-      "Chat history persistence",
-      "Voice input support"
+      "AI-driven spiritual guidance",
+      "Verse-specific explanations",
+      "Multi-language support",
+      "Daily wisdom notifications"
     ]
   },
+  /*
   {
     title: "Task Management SaaS",
     description: "Collaborative task management tool with drag-and-drop boards and team workspaces.",
@@ -57,6 +60,7 @@ export const projects = [
       "Multi-currency support"
     ]
   }
+  */
 ];
 
 export const skills = {
@@ -105,3 +109,4 @@ export const education = [
     score: "Percentage: 79%"
   }
 ];
+
